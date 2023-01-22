@@ -16,6 +16,8 @@ Additional tweaks for improved gameplay:
 * Water Stone and Rock Smash items are always available in a shop because if you obtained the item and then used/removed/tossed them, the seed could become unbeatable.
 * All shops will contain 1 type of PokeBall and 1 type of Repel. This will not cause a failure towards the end of the seed where the pool may have exhausted all of these items types and works on a first-accessible basis.
 * At least 1 shop will hold each X Item, allowing them to be obtained en masse.
+* The Rocket shop in Mahogany Town does not despawn when rockets are cleared out
+* The Mt Moon Gift Shop is normally closed at night but is open always for Shopsanity.
 
 
 Things to watch out for:
