@@ -37,15 +37,15 @@ By default, the pack also loads 'CatchEmallShops' modifier, which makes TM02 Hea
 
 Additional tweaks for improved gameplay:
 * Water Stone and Rock Smash items are always available in a shop because if you obtained the item and then used/removed/tossed them, the seed could become unbeatable.
-* All shops will contain 1 type of PokeBall and 1 type of Repel. This will not cause a failure towards the end of the seed where the pool may have exhausted all of these items types and works on a first-accessible basis.
-* At least 1 shop will hold each X Item, allowing them to be obtained en masse.
+* All early-game shops will contain 1 type of PokeBall and 1 type of Repel. This will not cause a failure towards the end of the seed where the pool may have exhausted all of these items types and works on a first-accessible basis.
+* At least 1 shop will hold each X Item, allowing them to be obtained en masse. This logic slightly changes when using the X Item behaviour detailled above.
 * The Rocket shop in Mahogany Town does not despawn when rockets are cleared out
 * The Mt Moon Gift Shop is normally closed at night but is open always for Shopsanity.
 
 
 Things to watch out for:
 * The TM Shop in Goldenrod still relies on the flags for talking to the TM12, TM02 and TM08 trainers respectively.
-* The second Mahogany Mart only spawns after clearing Team Rocket from the Radio Tower
+* The second Mahogany Mart only spawns after clearing Team Rocket from the Radio Tower.
 * **If playing Maximum/etc** you will want to get the rooftop sale, only possible after getting the phone number of the most northern trainer on Route 34 and waiting for a sale. The sale items are not randomised before the E4, since beating the E4 changes the items, but the items post E4 are included.
 
 Current limitations:
