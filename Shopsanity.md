@@ -2,6 +2,8 @@ Shopsanity option can be enabled separately with the modifier or using the pack 
 
 Shopsanity currently affected all standard marts in the game, allowing their items to be added to the pool of shuffled items. In some cases, there are patches in place to ensure that shops remain open longer than they might otherwise, or are affected by time of day.
 
+Note: This documentation assumes you are playing on the most recent version of the item randomiser.
+
 Some other shops are included, which without experience you may miss in your attempt.
 * Goldenrod Underground Bargain Shop
 * Goldenrod Underground Herb Shop
@@ -23,6 +25,14 @@ There is also a modifier to make X Items available in shops before progression, 
 - Rockets in Radio Tower
 - Tin Tower Sages
 - Route 25 Trainer Gauntlet
+
+By default, the pack also loads 'CatchEmallShops' modifier, which makes TM02 Headbutt and all the evoltionary stones available in at least one shop.
+
+
+**Logical Differences to other playthroughs**
+* The Goldenrod 5F TM Shop relies on other events for full stocking, for what would usually be the slots for TM02, TM08 and TM12 respectively. Speak with the NPCs to unlock these slots, which can be required. Note, two of these are free, but the Squirtbottle is required for TM08 Shop slot.
+* Rock Smash logic doesn't rely on the Squirtbottle at all, but rather that it in purchasable in a shop before being in logic.
+* Escape Rope and Water Stones, like Rock Smash, only are in logic once the item is purchasable from a shop, in regards to the Ruins of Alph chambers.
 
 
 Additional tweaks for improved gameplay:
