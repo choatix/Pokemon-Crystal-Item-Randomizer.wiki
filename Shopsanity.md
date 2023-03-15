@@ -10,6 +10,19 @@ Some other shops are included, which without experience you may miss in your att
 * Cianwood Pharmacy
 * Mt Moon Gift Shop
 * Indigo Plateau Mart
+* Vending Machines
+
+There are additional modifiers included in the Shopsanity pack, which will add other items.
+* Items from Buena (require Blue Card)
+* Items from Game Corners (Celadon & Goldenrod) (requires Coin Case)
+
+There is also a modifier to make X Items available in shops before progression, which would prevent needing to any of these fights until all the 7 X Items are available in a shop:
+- Victory Road Rival Fight
+- Snorlax
+- Any Kanto Gym Leader
+- Rockets in Radio Tower
+- Tin Tower Sages
+- Route 25 Trainer Gauntlet
 
 
 Additional tweaks for improved gameplay:
@@ -23,17 +36,14 @@ Additional tweaks for improved gameplay:
 Things to watch out for:
 * The TM Shop in Goldenrod still relies on the flags for talking to the TM12, TM02 and TM08 trainers respectively.
 * The second Mahogany Mart only spawns after clearing Team Rocket from the Radio Tower
-* If playing Maximum/etc you will want to get the rooftop sale, only possible after getting the phone number of the most northern trainer on Route 34 and waiting for a sale. The sale items are not randomised before the E4, since beating the E4 changes the items, but the items post E4 are included.
+* **If playing Maximum/etc** you will want to get the rooftop sale, only possible after getting the phone number of the most northern trainer on Route 34 and waiting for a sale. The sale items are not randomised before the E4, since beating the E4 changes the items, but the items post E4 are included.
 
 Current limitations:
 Progressive rods cannot appear in shops.
-The Goldenrod Underground Bargain Shop and Rooftop Sale items are not the standard price of items.
+Price randomisation is still in beta.
 
 Future Plans:
-Price randomisation
 Include more shops and other means of buying items into the randomiser
-* Drinks dispensers
-* Game Corner prizes
 * Ragecandybar Guy
+* Moo Moo Milk Guy
 * Lottery items
-* Buena Blue Card Items
