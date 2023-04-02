@@ -19,6 +19,7 @@ Patching Script:
 
 To use the patching script, download the associated scripts, included in the release of the speedchoice version. You will also need to download FLips from here:
 https://github.com/Alcaro/Flips
+Flips is an IPS patch capable of working in the command line, allowing it be used in the script.
 
 Include Flips, the .bat and the .ps1 file in the same folder. Copy in the IPS patch you plan to use, and include the gbc rom file you also plan to use. If there are multiple roms in the directory, it will detect which one is correct to be used. An error will be presented to the user if no rom matches. If you suspect this in in error, please file a bug report.
 
