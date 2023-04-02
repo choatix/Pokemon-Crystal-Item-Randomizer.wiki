@@ -9,4 +9,4 @@ Please note: the patches in the 'Auto' folder are not described. These are autom
 
 # Ban Locations
 ## Overview
-Use modifiers in this folder to remove locations you do not wish to visit within your rom. This will mark the location as unreachable. Making your own of these is reasonable if required, but changes may be required to the code to support some edge cases or different names.
+Use modifiers in this folder to remove locations you do not wish to visit within your rom. This will mark the location as unreachable. Making your own of these is reasonable if required, but changes may be required to the code to support some edge cases or different names. Please note, some of the items in these locations may be outdated for more recently added items, as they define precise items instead of the full locations in some scenarios.
