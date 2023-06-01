@@ -21,6 +21,8 @@ Multiple patches will be released with each release. Note the {V} will refer to 
 * If you tested the previous version in any way, use the patch on the previous rom. This only occurs if you have the previous version as a simple shortcut.
 * Otherwise, obtain a Crystal vanilla rom and use this rom. DO NOT ask for this, but you should be able to locate it.
 
+***
+
 Patching Script:
 
 To use the patching script, download the associated scripts, included in the release of the speedchoice version. You will also need to download FLips from here:
