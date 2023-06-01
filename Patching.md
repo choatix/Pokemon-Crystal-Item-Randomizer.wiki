@@ -3,6 +3,12 @@ Recommended tool: Lunar IPS / FLips
 Justification:
 Providing patches is preferred to sending direct files.
 
+**Order of Events:**
+1. Obtain a Vanilla 1.1 Crystal U rom.
+2. Use an IPS Tool to patch the VTo{Version}.ips onto the rom.
+3. Use ZX randomiser to randomise your rom.
+4. With the output of ZX, put the rom into item randomiser.
+
 Naming scheme:
 Multiple patches will be released with each release. Note the {V} will refer to current version as a placeholder.
 * Vto{V} - Vanilla Crystal rom to latest version
