@@ -10,6 +10,7 @@ Providing patches is preferred to sending direct files.
 2. Use an IPS Tool to patch the VTo{Version}.ips onto the rom.
 3. Use ZX randomiser to randomise your rom.
 4. With the output of ZX, put the rom into item randomiser.
+5. Play with a GBC Emulator of your choice.
 
 ***
 
