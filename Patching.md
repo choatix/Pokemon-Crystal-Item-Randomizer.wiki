@@ -11,6 +11,8 @@ Providing patches is preferred to sending direct files.
 3. Use ZX randomiser to randomise your rom.
 4. With the output of ZX, put the rom into item randomiser.
 
+***
+
 Naming scheme:
 Multiple patches will be released with each release. Note the {V} will refer to current version as a placeholder.
 * Vto{V} - Vanilla Crystal rom to latest version
