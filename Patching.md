@@ -3,6 +3,8 @@ Recommended tool: Lunar IPS / FLips
 Justification:
 Providing patches is preferred to sending direct files.
 
+***
+
 **Order of Events:**
 1. Obtain a Vanilla 1.1 Crystal U rom.
 2. Use an IPS Tool to patch the VTo{Version}.ips onto the rom.
