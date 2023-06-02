@@ -13,8 +13,7 @@ Outlines the changes made in Pokemon Crystal (Key) Item Randomiser: Verson 7.2.
 * Prevent the user using invalid combinations of modifiers.
 
 ## Warp Support
-* Allows using a warp randomiser to shuffle the warps. Item rando can read this and ensure a beatable rom. 
-* 
+* Allows using a warp randomiser to shuffle the warps. Item rando can read this and ensure a beatable rom.
 
 ## Hint Support
 * Re-implement hints to be more correct. See wiki page for more information.
@@ -45,26 +44,24 @@ Outlines the changes made in Pokemon Crystal (Key) Item Randomiser: Verson 7.2.
 
 ***
 
-
 # Speedchoice Changes
 Outlines the changes made in Pokemon Crystal Speedchoice: Version 7.5
-##Add shopsanity functionality, summarised as:
-**  Preventing buying multiple of a key item
-**  Prevent item abuse for certain shops
-**  Placeholder items for badges and other flags
+## Shopsanity Changes
+*  Preventing buying multiple of a key item
+*  Prevent item abuse for certain shops
+*  Placeholder items for badges and other flags
 
-##QoL Improvements
-**  Show Kanto Badge entries on Trainer Card
-**  Repel re-use from BW2 onwards
+## QoL Improvements
+*  Show Kanto Badge entries on Trainer Card
+*  Repel re-use from BW2 onwards
 
-* Add speed options
-** Disabling animations for HP Draining and attack animations
-** Disable Surf Music
-** Disable Bike Music
-** Guaranteed Catch
-** Bike Indoors
-** Show TM Moves when picking up
-
+## Speed Options
+* Disabling animations for HP Draining and attack animations
+* Disable Surf Music
+* Disable Bike Music
+* Guaranteed Catch
+* Bike Indoors
+* Show TM Moves when picking up
 
 ## Add Play Modes
 * Evolve Every Level Mode
@@ -80,7 +77,7 @@ Outlines the changes made in Pokemon Crystal Speedchoice: Version 7.5
 * Fix visual bugs
 
 
-Other resources with updates:
+# Other resources with updates:
 * ZX Support - now supports many of the features in ZX. Even though at a global release for the main components, future updates will still be made to this tool. This is an extension of UPR-Speedchoice. Please report any missing functionalities not listed currently.
 
 * Warp Randomiser - now supports warp randomisation as part of item randomiser logic as the logic has been included. Requires enabling the warps pack and tweaking to your heart's content.
