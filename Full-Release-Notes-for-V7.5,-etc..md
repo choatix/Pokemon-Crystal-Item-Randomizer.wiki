@@ -1,7 +1,7 @@
 This document will document the major changes and supports between the last global releases.
 Previous released versions here reference:
 * 7.3.1 Speedchoice
-* 5.3 Item Randomiser
+* 6.0.7 Item Randomiser
 
 ***
 
@@ -9,11 +9,28 @@ Previous released versions here reference:
 # Item Randomiser Changes
 Outlines the changes made in Pokemon Crystal (Key) Item Randomiser: Verson 7.2.
 
+## UI
+* Prevent the user using invalid combinations of modifiers.
+
 ## Warp Support
 * Allows using a warp randomiser to shuffle the warps. Item rando can read this and ensure a beatable rom. 
 * 
 
+## Hint Support
+* Re-implement hints to be more correct. See wiki page for more information.
 
+## Bug Fixes
+* Fix issues with non-extreme runs bypassing Snorlax
+* Fix missed items and bad patching
+
+## Modes
+* Add ExtremeKeyItem+TM Mode
+* Add modifier to remove flash requirement from caves
+* Conversly, a new modifier option to require dark caves without Flash
+* Shopsanity mode added, shuffling in shop items. Read the wiki for more information.
+* RandomizeUnaffectedItems - removing the need to shuffle items at all in UPR/ZX.
+* InvertTrainers - for the memes
+* Race Mode option to exchange seeds/etc without rom exchange
 
 ## Item-related Speedchoice Handling
 * More item options are locked by item randomiser when generating, such as Good Marts & Start With Bike.
@@ -25,7 +42,6 @@ Outlines the changes made in Pokemon Crystal (Key) Item Randomiser: Verson 7.2.
 * Start with Repel in bag modifier
 * Item rando handling for EXP Share options
 * Make static encounters (Headbutt/Rock Smash) 100% without Repel, 0% with Repel
-
 
 ***
 
