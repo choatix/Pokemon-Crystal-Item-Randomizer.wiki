@@ -38,5 +38,5 @@ Include Flips, the .bat and the .ps1 file in the same folder. Copy in the IPS pa
 
 The correct patch will be detected and used, automatically applying the patch for you and producing a rom with the output of the version that it is. This will also confirm the rom value for you, presenting an error if it does not match the intended output. 
 
-UPR has been modified alongside this script to only allow the exact 7.4.12 Rom, so if the patching failed, UPR will not open the rom correctly.
+UPR has been modified alongside this script to only allow the exact V8 Rom, so if the patching failed, UPR will not open the rom correctly.
 
