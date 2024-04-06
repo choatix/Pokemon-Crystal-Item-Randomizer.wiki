@@ -19,7 +19,9 @@ https://github.com/choatix/zxplus/releases/tag/v5.1.0
 
 https://github.com/choatix/pokemon-crystal-map-randomizer/releases/tag/SCV812
 
-Version 8 Full Changenotes:
+## Version 8 Full Changenotes
 https://github.com/choatix/Pokemon-Crystal-Item-Randomizer/releases/tag/v8.1.2
+
+All other sections changenotes are included in their base release.
 
 
