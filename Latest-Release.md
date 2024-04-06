@@ -3,7 +3,7 @@
 
 Please download all the components for working with the latest version.
 
-**Item Rando**
+**Item Rando** [8.1.3]
 
 https://github.com/choatix/Pokemon-Crystal-Item-Randomizer/releases/tag/v8.1.3
 
