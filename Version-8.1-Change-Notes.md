@@ -16,6 +16,7 @@ Item Randomiser Changes:
 * Remove E4 requirement when playing with EasyPhoneCallTrainers.
 * Fix Unaffected Items not being affected by upgrades.
 * Fix issue with error messages not displaying in the UI.
+* Fix issue with shopsanity and ruins item chambers.
 
 ZX Changes:
 * Add logs for field item changes
