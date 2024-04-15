@@ -7,7 +7,7 @@ Previous released versions here reference:
 
 
 # Item Randomiser Changes
-Outlines the changes made in Pokemon Crystal (Key) Item Randomiser: Verson 7.2.
+Outlines the changes made in Pokemon Crystal (Key) Item Randomiser: Version 8.
 
 ## UI
 * Prevent the user using invalid combinations of modifiers.
