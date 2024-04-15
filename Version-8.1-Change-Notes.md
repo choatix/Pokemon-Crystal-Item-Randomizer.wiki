@@ -1,4 +1,4 @@
-Changes detailed below for Version 8.1.0 of Item Randomiser, 8.1.0 Speedchoice.
+Changes detailed below for Version 8.1.0-8.1.4 of Item Randomiser, 8.1.0 Speedchoice.
 
 Item Randomiser Changes:
 * Add FullJohto mode
